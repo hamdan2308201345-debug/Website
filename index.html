@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maison H — Luxury Perfume Boutique Dubai</title>
+<meta name="description" content="Luxury oud, perfume and gift sets in Dubai. Sample boutique website by Hamdan Studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('maisonh-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<style>
+:root{--bg:#070708;--surface:#101014;--surface2:#17171e;--gold:#d4af37;--gold2:#f0d47a;--goldsoft:rgba(212,175,55,.14);--border:rgba(212,175,55,.28);--text:#f6f1e7;--muted:#b8b0a1;--radius:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden;opacity:1}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.container{width:min(1180px,92%);margin:0 auto}
+section{padding:76px 0;border-bottom:1px solid rgba(255,255,255,.07);opacity:1;visibility:visible;background:var(--bg)}
+section[id]{scroll-margin-top:86px}
+h1,h2,h3{font-family:Cinzel,serif;line-height:1.18}
+h1{font-size:clamp(2.4rem,5.5vw,4.4rem);margin:16px 0}
+h2{font-size:clamp(1.9rem,3.6vw,2.9rem)}
+h3{font-size:1.15rem}
+.gold{color:var(--gold)}
+.muted{color:var(--muted)}
+.eyebrow{display:inline-block;padding:7px 14px;border:1px solid var(--border);border-radius:999px;background:var(--goldsoft);color:var(--gold2);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+header{position:sticky;top:0;z-index:100;background:rgba(7,7,8,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px;font-family:Cinzel,serif;font-weight:700;letter-spacing:.12em}
+.crest{width:38px;height:42px;display:grid;place-items:center;border:1.5px solid var(--gold);border-radius:7px 7px 17px 17px;color:var(--gold);font-size:1.1rem;background:var(--goldsoft)}
+.nav-links{display:flex;gap:20px;align-items:center;color:var(--muted);font-size:.92rem}
+.nav-links a{transition:color .25s}
+.nav-links a:hover{color:var(--gold2)}
+.menu-toggle{display:none;background:var(--surface2);color:var(--text);border:1px solid var(--border);border-radius:9px;padding:9px 13px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:11px;font-weight:700;font-size:.92rem;border:1px solid transparent;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.btn:hover{transform:translateY(-3px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),#b88e1d);color:#100d04;box-shadow:0 10px 28px rgba(212,175,55,.22)}
+.btn-outline{border-color:var(--border);background:rgba(212,175,55,.07);color:var(--text)}
+.btn-small{padding:10px 15px;font-size:.86rem}
+.hero{position:relative;padding:88px 0 80px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,7,8,.96) 20%,rgba(7,7,8,.62) 65%,rgba(7,7,8,.35)),url("https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1800&q=80") center/cover;animation:heroZoom 18s ease-in-out infinite alternate}
+@keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.07)}}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center;opacity:1}
+.hero p{color:#d8d0bf;font-size:1.05rem;max-width:620px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stat{padding:12px 16px;border:1px solid var(--border);border-radius:12px;background:rgba(16,16,20,.82)}
+.stat strong{display:block;color:var(--gold2);font-family:Cinzel,serif}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-card{background:rgba(16,16,20,.94);border:1px solid var(--border);border-radius:22px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,.45);animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.price{color:var(--gold2);font-weight:800;font-size:1.35rem;margin:8px 0}
+.section-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:30px}
+.section-head p{color:var(--muted);max-width:560px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
+.card{background:var(--surface);border:1px solid rgba(255,255,255,.09);border-radius:var(--radius);overflow:hidden;opacity:1;transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+.card:hover{transform:translateY(-7px);border-color:var(--border);box-shadow:0 20px 44px rgba(0,0,0,.38)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:21px}
+.card-body p{color:var(--muted);font-size:.94rem}
+.card-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;flex-wrap:wrap}
+.notes{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.notes span{font-size:.74rem;padding:5px 9px;border-radius:999px;background:var(--goldsoft);color:var(--gold2);border:1px solid var(--border)}
+.story-img{border-radius:22px;overflow:hidden;border:1px solid var(--border)}
+.story-img img{width:100%;aspect-ratio:4/3;object-fit:cover;animation:heroZoom 16s ease-in-out infinite alternate}
+.checks{list-style:none;display:grid;gap:11px;margin-top:20px}
+.checks li::before{content:"✦ ";color:var(--gold)}
+.gift{background:linear-gradient(135deg,#141109,#0b0b0e 60%)}
+.review{padding:24px}
+.stars{color:var(--gold);letter-spacing:.18em;margin-bottom:12px}
+.review p{color:#ddd5c5}
+.review strong{display:block;margin-top:16px;color:var(--gold2)}
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:24px}
+.info{display:grid;gap:13px}
+.info div{padding:17px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:var(--surface)}
+.info strong{color:var(--gold2)}
+.selection{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:24px}
+.selection ul{list-style:none;display:grid;gap:9px;margin:16px 0;color:var(--muted)}
+.selection li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(255,255,255,.07);padding-bottom:8px}
+.total{display:flex;justify-content:space-between;font-size:1.1rem;margin:16px 0}
+.total strong{color:var(--gold2)}
+footer{padding:42px 0;background:#050506;color:var(--muted)}
+.footer-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:200;background:linear-gradient(135deg,var(--gold2),#b88e1d);color:#100d04;font-weight:800;padding:14px 18px;border-radius:999px;box-shadow:0 16px 36px rgba(0,0,0,.45);transition:transform .25s}
+.float-wa:hover{transform:translateY(-3px)}
+@media(max-width:900px){.hero-grid,.grid-2,.contact-grid{grid-template-columns:1fr}.grid-3{grid-template-columns:1fr 1fr}.nav-links{display:none;position:absolute;top:70px;left:4%;right:4%;flex-direction:column;align-items:stretch;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px}.nav-links.open{display:flex}.menu-toggle{display:block}}
+@media(max-width:600px){section{padding:56px 0}.grid-3{grid-template-columns:1fr}.hero{padding:62px 0}.float-wa{right:12px;bottom:12px;padding:12px 15px}}
+
+/* Bright / dark luxury themes */
+html{color-scheme:dark}
+html[data-theme="light"]{color-scheme:light;--bg:#faf6ec;--surface:#fffdf7;--surface2:#f3ead7;--gold:#a87f14;--gold2:#7d5c08;--goldsoft:rgba(168,127,20,.13);--border:rgba(140,105,20,.42);--text:#241b0d;--muted:#65563d}
+body,section,header,.card,.hero-card,.stat,.info div,.selection,footer{transition:background-color .45s ease,color .45s ease,border-color .45s ease}
+html[data-theme="light"] header{background:rgba(250,246,236,.94)}
+html[data-theme="light"] section{border-bottom-color:rgba(90,70,25,.14)}
+html[data-theme="light"] .hero-bg{background:linear-gradient(90deg,rgba(250,246,236,.97) 18%,rgba(250,246,236,.78) 62%,rgba(250,246,236,.38)),url("https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1800&q=80") center/cover}
+html[data-theme="light"] .hero p{color:#4c3f28}
+html[data-theme="light"] .stat,html[data-theme="light"] .hero-card{background:rgba(255,253,247,.96);box-shadow:0 20px 48px rgba(105,80,25,.18)}
+html[data-theme="light"] .card,html[data-theme="light"] .info div{border-color:rgba(110,85,30,.2)}
+html[data-theme="light"] .card:hover{box-shadow:0 20px 44px rgba(105,80,25,.2)}
+html[data-theme="light"] .gift{background:linear-gradient(135deg,#f6ecd4,#fffdf7 62%)}
+html[data-theme="light"] .review p{color:#43361f}
+html[data-theme="light"] .selection li{border-bottom-color:rgba(90,70,25,.15)}
+html[data-theme="light"] footer{background:#f1e7d2;color:#65563d}
+.theme-toggle{background:var(--goldsoft);color:var(--gold2);border:1px solid var(--border);border-radius:999px;padding:9px 14px;font-weight:800;cursor:pointer;font-family:inherit;transition:transform .25s,background-color .3s}
+.theme-toggle:hover{transform:translateY(-2px)}
+/* AI perfume assistant */
+.ai-launch{position:fixed;left:18px;bottom:18px;z-index:210;background:var(--surface);color:var(--gold2);border:1.5px solid var(--gold);font-weight:800;padding:14px 18px;border-radius:999px;box-shadow:0 16px 36px rgba(0,0,0,.35);cursor:pointer;font-family:inherit;transition:transform .25s}
+.ai-launch:hover{transform:translateY(-3px)}
+.ai-panel{position:fixed;left:18px;bottom:82px;z-index:220;width:min(370px,calc(100vw - 24px));max-height:min(560px,calc(100vh - 110px));display:flex;flex-direction:column;background:var(--surface);color:var(--text);border:1.5px solid var(--border);border-radius:20px;box-shadow:0 26px 64px rgba(0,0,0,.42);overflow:hidden;opacity:1;visibility:visible;animation:aiIn .35s ease}
+.ai-panel[hidden]{display:none}
+@keyframes aiIn{from{transform:translateY(14px)}to{transform:translateY(0)}}
+.ai-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 18px;background:var(--goldsoft);border-bottom:1px solid var(--border)}
+.ai-head strong{font-family:Cinzel,serif;color:var(--gold2)}
+.ai-head span{display:block;font-size:.78rem;color:var(--muted);font-family:'Plus Jakarta Sans',sans-serif}
+.ai-close{background:transparent;border:1px solid var(--border);color:var(--text);width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1rem}
+.ai-msgs{padding:16px;overflow-y:auto;display:grid;gap:10px;align-content:start}
+.ai-msg{padding:11px 13px;border-radius:14px;font-size:.92rem;max-width:92%}
+.ai-msg.bot{background:var(--surface2);border:1px solid var(--border);justify-self:start}
+.ai-msg.user{background:linear-gradient(135deg,var(--gold2),#b88e1d);color:#100d04;font-weight:700;justify-self:end}
+.ai-msg a{color:var(--gold2);font-weight:800;text-decoration:underline}
+.ai-chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 12px}
+.ai-chip{border:1px solid var(--border);background:var(--goldsoft);color:var(--gold2);border-radius:999px;padding:8px 12px;font-weight:700;cursor:pointer;font-family:inherit;font-size:.85rem}
+.ai-chip:hover{transform:translateY(-1px)}
+.ai-form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--border)}
+.ai-form input{flex:1;min-width:0;padding:11px 12px;border-radius:11px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-family:inherit}
+.ai-form button{border:0;border-radius:11px;padding:11px 15px;background:linear-gradient(135deg,var(--gold2),#b88e1d);color:#100d04;font-weight:800;cursor:pointer;font-family:inherit}
+@media(max-width:600px){.ai-launch{left:12px;bottom:12px;padding:12px 14px}.ai-panel{left:12px;bottom:72px}.theme-toggle{padding:8px 11px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#top"><span class="crest">H</span><span>MAISON H</span></a>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to bright mode">☀ Bright</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰ Menu</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#collections">Collections</a>
+      <a href="#best-sellers">Best Sellers</a>
+      <a href="#oud">Our Oud</a>
+      <a href="#gifts">Gift Sets</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn-gold btn-small" href="https://wa.me/971500000000?text=Hi%2C%20I%20want%20to%20order%20perfume" target="_blank" rel="noopener">Order on WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Dubai Luxury Perfume Boutique</span>
+      <h1>Wear the scent<br>of <span class="gold">quiet luxury.</span></h1>
+      <p>Rare oud, amber, saffron and rose — blended for Dubai evenings, majlis gatherings and unforgettable entrances. Sample boutique website, ready to customise with your brand, products and prices.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#best-sellers">Shop Best Sellers</a>
+        <a class="btn btn-outline" href="https://wa.me/971500000000?text=Hi%2C%20please%20help%20me%20choose%20a%20perfume" target="_blank" rel="noopener">Ask a Specialist</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>100%</strong><span>Original blends</span></div>
+        <div class="stat"><strong>Same Day</strong><span>Dubai delivery</span></div>
+        <div class="stat"><strong>Gift Ready</strong><span>Luxury wrapping</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1000&q=80" alt="Luxury perfume bottle">
+      <h3 style="margin-top:18px">Signature Oud Noir</h3>
+      <p class="muted">Cambodian oud · saffron · black amber</p>
+      <div class="price">AED 450 <span class="muted" style="font-size:.85rem">sample price</span></div>
+      <button class="btn btn-gold add-btn" data-name="Signature Oud Noir" data-price="450">Add to Selection</button>
+    </div>
+  </div>
+</section>
+
+<section id="collections">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Collections</span><h2>Three worlds of fragrance</h2></div>
+      <p>From deep Arabian oud to bright daytime freshness — a collection for every mood, season and occasion.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=1000&q=80" alt="Oud perfume collection">
+        <div class="card-body"><h3>Royal Oud</h3><p>Deep, smoky and powerful. Pure oud oils and extrait parfums for evening presence.</p><div class="notes"><span>Oud</span><span>Amber</span><span>Leather</span></div><div class="card-foot"><span class="price">From AED 380</span><a class="btn btn-outline btn-small" href="#best-sellers">Explore</a></div></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1000&q=80" alt="Floral perfume collection">
+        <div class="card-body"><h3>Rose &amp; Musk</h3><p>Soft Taif rose, white musk and vanilla. Elegant, clean and long-lasting.</p><div class="notes"><span>Rose</span><span>Musk</span><span>Vanilla</span></div><div class="card-foot"><span class="price">From AED 290</span><a class="btn btn-outline btn-small" href="#best-sellers">Explore</a></div></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=1000&q=80" alt="Fresh perfume collection">
+        <div class="card-body"><h3>Fresh Dubai</h3><p>Bergamot, neroli and sea breeze. Bright luxury for work, travel and daytime.</p><div class="notes"><span>Bergamot</span><span>Neroli</span><span>Cedar</span></div><div class="card-foot"><span class="price">From AED 240</span><a class="btn btn-outline btn-small" href="#best-sellers">Explore</a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="best-sellers">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Best Sellers</span><h2>Most loved in Dubai</h2></div>
+      <p>Tap “Add to Selection”, then order everything together on WhatsApp. Prices shown are sample AED prices.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1000&q=80" alt="Oud Noir perfume">
+        <div class="card-body"><h3>Oud Noir Extrait</h3><p>100ml · 12+ hour longevity · unisex</p><div class="notes"><span>Oud</span><span>Saffron</span><span>Amber</span></div><div class="card-foot"><span class="price">AED 450</span><button class="btn btn-gold btn-small add-btn" data-name="Oud Noir Extrait" data-price="450">Add</button></div></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?auto=format&fit=crop&w=1000&q=80" alt="Rose perfume">
+        <div class="card-body"><h3>Taif Rose Musk</h3><p>75ml · soft floral musk · for her</p><div class="notes"><span>Taif Rose</span><span>Musk</span><span>Peony</span></div><div class="card-foot"><span class="price">AED 320</span><button class="btn btn-gold btn-small add-btn" data-name="Taif Rose Musk" data-price="320">Add</button></div></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1616949755610-8c9bbc08f138?auto=format&fit=crop&w=1000&q=80" alt="Amber perfume">
+        <div class="card-body"><h3>Golden Amber</h3><p>100ml · warm evening scent · unisex</p><div class="notes"><span>Amber</span><span>Vanilla</span><span>Tonka</span></div><div class="card-foot"><span class="price">AED 390</span><button class="btn btn-gold btn-small add-btn" data-name="Golden Amber" data-price="390">Add</button></div></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1557170334-a9632e77c6e4?auto=format&fit=crop&w=1000&q=80" alt="Citrus perfume">
+        <div class="card-body"><h3>Dubai Citrus</h3><p>100ml · fresh daytime · for him</p><div class="notes"><span>Bergamot</span><span>Ginger</span><span>Vetiver</span></div><div class="card-foot"><span class="price">AED 260</span><button class="btn btn-gold btn-small add-btn" data-name="Dubai Citrus" data-price="260">Add</button></div></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=1000&q=80" alt="Bakhoor and oud wood">
+        <div class="card-body"><h3>Royal Bakhoor</h3><p>Premium incense chips · home &amp; majlis</p><div class="notes"><span>Oud Wood</span><span>Rose</span><span>Sandal</span></div><div class="card-foot"><span class="price">AED 180</span><button class="btn btn-gold btn-small add-btn" data-name="Royal Bakhoor" data-price="180">Add</button></div></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1610461888750-10bfc601b874?auto=format&fit=crop&w=1000&q=80" alt="Pure oud oil">
+        <div class="card-body"><h3>Pure Hindi Oud Oil</h3><p>3ml attar · concentrated · collector grade</p><div class="notes"><span>Hindi Oud</span><span>Smoke</span><span>Resin</span></div><div class="card-foot"><span class="price">AED 650</span><button class="btn btn-gold btn-small add-btn" data-name="Pure Hindi Oud Oil" data-price="650">Add</button></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="oud">
+  <div class="container grid-2">
+    <div class="story-img"><img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=1200&q=80" alt="Oud ingredients and perfume craft"></div>
+    <div>
+      <span class="eyebrow">Our Oud Story</span>
+      <h2>From rare wood<br>to <span class="gold">royal scent</span></h2>
+      <p class="muted" style="margin-top:16px">Every blend begins with carefully aged oud, balanced by master perfumers so the first spray is smooth — never harsh — and the dry-down stays rich for hours on skin and fabric.</p>
+      <ul class="checks">
+        <li>Aged natural oud, no harsh synthetic opening</li>
+        <li>High perfume concentration for true longevity</li>
+        <li>Tested in Dubai heat and humidity</li>
+        <li>Hand-finished bottles with gold detailing</li>
+      </ul>
+      <div class="hero-actions"><a class="btn btn-gold" href="https://wa.me/971500000000?text=Hi%2C%20tell%20me%20about%20your%20oud%20collection" target="_blank" rel="noopener">Ask About Oud</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="gifts" class="gift">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Gift Sets</span><h2>Gifts that speak luxury</h2></div>
+      <p>Weddings, Eid, corporate gifting and VIP clients — boxed, ribboned and ready to present.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1000&q=80" alt="Luxury gift box"><div class="card-body"><h3>Classic Gift Box</h3><p>Perfume 75ml + travel spray + greeting card.</p><div class="card-foot"><span class="price">AED 420</span><button class="btn btn-gold btn-small add-btn" data-name="Classic Gift Box" data-price="420">Add</button></div></div></article>
+      <article class="card"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=1000&q=80" alt="Premium gift set"><div class="card-body"><h3>Royal Oud Set</h3><p>Oud extrait + bakhoor + mabkhara burner.</p><div class="card-foot"><span class="price">AED 780</span><button class="btn btn-gold btn-small add-btn" data-name="Royal Oud Set" data-price="780">Add</button></div></div></article>
+      <article class="card"><img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=1000&q=80" alt="Corporate gift sets"><div class="card-body"><h3>Corporate Gifting</h3><p>Custom logo sleeve, bulk pricing, Dubai delivery.</p><div class="card-foot"><span class="price">Custom</span><a class="btn btn-outline btn-small" href="https://wa.me/971500000000?text=Hi%2C%20I%20need%20corporate%20gift%20sets" target="_blank" rel="noopener">Enquire</a></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Reviews</span><h2>Loved across the Emirates</h2></div>
+      <p>Sample reviews — replace with your verified Google and Instagram reviews.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card review"><div class="stars">★★★★★</div><p>“Oud Noir lasted from morning majlis to midnight. Three people asked what I was wearing.”</p><strong>Ahmed R. — Dubai</strong></article>
+      <article class="card review"><div class="stars">★★★★★</div><p>“The gift box looked like jewellery. My mother refused to throw away the packaging.”</p><strong>Sara M. — Abu Dhabi</strong></article>
+      <article class="card review"><div class="stars">★★★★★</div><p>“Finally a rose musk that is elegant, not powdery. Same-day delivery to JLT.”</p><strong>Layla K. — Jumeirah</strong></article>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Visit &amp; Order</span><h2>Your selection</h2></div>
+      <p>Add products above, review your selection here, then send it in one WhatsApp message.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="info">
+        <div><strong>Boutique</strong><br><span class="muted">Sample address — Deira, Dubai, UAE</span></div>
+        <div><strong>Opening Hours</strong><br><span class="muted">Open daily 10:00 AM – 10:00 PM</span></div>
+        <div><strong>WhatsApp</strong><br><span class="muted">+971 50 000 0000 (sample number)</span></div>
+        <div><strong>Delivery</strong><br><span class="muted">Same-day Dubai · Next-day across UAE</span></div>
+        <a class="btn btn-outline" href="https://wa.me/971500000000?text=Hi%2C%20I%20want%20to%20visit%20your%20perfume%20boutique" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+      <div class="selection">
+        <h3>Selected Items</h3>
+        <ul id="cartList"><li><span>No items yet — add a perfume above.</span><span></span></li></ul>
+        <div class="total"><span>Estimated Total (Sample)</span><strong id="cartTotal">AED 0</strong></div>
+        <button class="btn btn-gold" id="orderBtn" style="width:100%">Order Selection on WhatsApp</button>
+        <button class="btn btn-outline" id="clearBtn" style="width:100%;margin-top:10px">Clear Selection</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div><span class="crest" style="display:inline-grid;vertical-align:middle;margin-right:8px">H</span><strong style="color:var(--text)">MAISON H</strong><br><span>Sample luxury perfume boutique website.</span></div>
+    <div>Collections · Best Sellers · Gift Sets<br>Designed by Hamdan Studio Dubai</div>
+    <div>WhatsApp +971 50 000 0000<br>Open daily 10 AM – 10 PM</div>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/971500000000?text=Hi%2C%20I%20want%20to%20order%20perfume" target="_blank" rel="noopener">WhatsApp Order</a>
+
+
+<button class="ai-launch" id="aiLaunch" type="button" aria-haspopup="dialog">✦ AI Perfume Finder</button>
+<div class="ai-panel" id="aiPanel" role="dialog" aria-label="AI perfume assistant" hidden>
+  <div class="ai-head"><div><strong>Maison H Assistant</strong><span>AI perfume finder · replies instantly</span></div><button class="ai-close" id="aiClose" type="button" aria-label="Close assistant">✕</button></div>
+  <div class="ai-msgs" id="aiMsgs" aria-live="polite"></div>
+  <div class="ai-chips" id="aiChips"></div>
+  <form class="ai-form" id="aiForm"><input id="aiInput" type="text" placeholder="Ask: oud, rose, fresh, gift…" autocomplete="off"><button type="submit">Send</button></form>
+</div>
+<script>
+var cart=[];
+var list=document.getElementById('cartList');
+var totalEl=document.getElementById('cartTotal');
+function renderCart(){
+  list.innerHTML='';
+  if(cart.length===0){
+    list.innerHTML='<li><span>No items yet — add a perfume above.</span><span></span></li>';
+  }else{
+    cart.forEach(function(item){
+      var li=document.createElement('li');
+      li.innerHTML='<span>'+item.name+'</span><span>AED '+item.price+'</span>';
+      list.appendChild(li);
+    });
+  }
+  var total=cart.reduce(function(s,i){return s+i.price;},0);
+  totalEl.textContent='AED '+total;
+}
+document.querySelectorAll('.add-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    cart.push({name:btn.getAttribute('data-name'),price:parseInt(btn.getAttribute('data-price'),10)});
+    renderCart();
+    var old=btn.textContent;
+    btn.textContent='Added ✓';
+    setTimeout(function(){btn.textContent=old;},1200);
+    document.getElementById('visit').scrollIntoView({behavior:'smooth'});
+  });
+});
+document.getElementById('clearBtn').addEventListener('click',function(){cart=[];renderCart();});
+document.getElementById('orderBtn').addEventListener('click',function(){
+  var msg;
+  if(cart.length===0){
+    msg='Hi, I want to order perfume. Please help me choose.';
+  }else{
+    var lines=cart.map(function(i){return '- '+i.name+' (AED '+i.price+')';});
+    var total=cart.reduce(function(s,i){return s+i.price;},0);
+    msg='Hi, I want to order:\n'+lines.join('\n')+'\nEstimated total: AED '+total;
+  }
+  window.open('https://wa.me/971500000000?text='+encodeURIComponent(msg),'_blank');
+});
+var toggle=document.getElementById('menuToggle');
+var links=document.getElementById('navLinks');
+toggle.addEventListener('click',function(){links.classList.toggle('open');});
+links.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){links.classList.remove('open');});});
+renderCart();
+
+// Bright / dark mode (remembered)
+(function(){
+  var btn=document.getElementById('themeToggle');
+  function apply(theme){
+    document.documentElement.setAttribute('data-theme',theme);
+    btn.textContent=theme==='light'?'☾ Dark':'☀ Bright';
+    btn.setAttribute('aria-label',theme==='light'?'Switch to dark mode':'Switch to bright mode');
+    try{localStorage.setItem('maisonh-theme',theme);}catch(e){}
+  }
+  apply(document.documentElement.getAttribute('data-theme')==='light'?'light':'dark');
+  btn.addEventListener('click',function(){
+    apply(document.documentElement.getAttribute('data-theme')==='light'?'dark':'light');
+  });
+})();
+
+// AI perfume finder (front-end, rule-based)
+(function(){
+  var launch=document.getElementById('aiLaunch'),panel=document.getElementById('aiPanel'),
+      closeBtn=document.getElementById('aiClose'),msgs=document.getElementById('aiMsgs'),
+      chips=document.getElementById('aiChips'),form=document.getElementById('aiForm'),
+      input=document.getElementById('aiInput'),started=false,occasion='';
+  var products={
+    evening:{low:['Royal Bakhoor',180,'warm oud incense for majlis and home'],mid:['Golden Amber',390,'warm amber, vanilla and tonka for evenings'],high:['Oud Noir Extrait',450,'oud, saffron and amber with 12+ hour longevity']},
+    daily:{low:['Dubai Citrus',260,'bergamot, ginger and vetiver — fresh for work and daytime'],mid:['Taif Rose Musk',320,'soft Taif rose and white musk, elegant all day'],high:['Golden Amber',390,'warm but smooth, a signature day-to-evening scent']},
+    gift:{low:['Royal Bakhoor',180,'a beautiful home and majlis gift'],mid:['Classic Gift Box',420,'75ml perfume, travel spray and greeting card'],high:['Royal Oud Set',780,'oud extrait, bakhoor and mabkhara burner']},
+    home:{low:['Royal Bakhoor',180,'premium oud incense chips for home and majlis'],mid:['Classic Gift Box',420,'perfume and travel spray in a luxury box'],high:['Pure Hindi Oud Oil',650,'concentrated collector-grade Hindi oud attar']}
+  };
+  function add(text,who){
+    var d=document.createElement('div');d.className='ai-msg '+(who||'bot');d.innerHTML=text;
+    msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;
+  }
+  function setChips(list){
+    chips.innerHTML='';
+    list.forEach(function(item){
+      var b=document.createElement('button');b.type='button';b.className='ai-chip';b.textContent=item[0];
+      b.addEventListener('click',function(){item[1]();});chips.appendChild(b);
+    });
+  }
+  function askOccasion(){
+    add('Assalamu alaikum, I am your Maison H assistant ✦ What is the perfume for?');
+    setChips([
+      ['🌙 Evening / Majlis',function(){pick('evening','Evening / Majlis');}],
+      ['☀ Daily / Work',function(){pick('daily','Daily / Work');}],
+      ['🎁 A Gift',function(){pick('gift','A Gift');}],
+      ['🏠 Home / Bakhoor',function(){pick('home','Home / Bakhoor');}]
+    ]);
+  }
+  function pick(key,label){
+    occasion=key;add(label,'user');
+    add('Beautiful choice. What is your budget?');
+    setChips([
+      ['Under AED 300',function(){recommend('low','Under AED 300');}],
+      ['AED 300–500',function(){recommend('mid','AED 300–500');}],
+      ['AED 500+',function(){recommend('high','AED 500+');}]
+    ]);
+  }
+  function recommend(band,label){
+    add(label,'user');
+    var p=products[occasion||'evening'][band];
+    var wa='https://wa.me/971500000000?text='+encodeURIComponent('Hi, the AI assistant recommended '+p[0]+' (AED '+p[1]+'). I want to order it.');
+    add('My recommendation for you: <strong>'+p[0]+'</strong> — AED '+p[1]+' (sample price). '+p[2]+'.<br><a href="'+wa+'" target="_blank" rel="noopener">Order on WhatsApp →</a>');
+    setChips([['↺ Find another',askOccasion],['View Best Sellers',function(){panel.hidden=true;document.getElementById('best-sellers').scrollIntoView({behavior:'smooth'});}]]);
+  }
+  function answer(text){
+    var t=text.toLowerCase();
+    if(t.indexOf('oud')>-1)return add('For oud lovers: <strong>Oud Noir Extrait</strong> (AED 450) for evenings, or <strong>Pure Hindi Oud Oil</strong> (AED 650) for collectors.');
+    if(t.indexOf('rose')>-1||t.indexOf('musk')>-1||t.indexOf('her')>-1)return add('I suggest <strong>Taif Rose Musk</strong> — AED 320. Soft rose, white musk and peony, elegant and long-lasting.');
+    if(t.indexOf('fresh')>-1||t.indexOf('citrus')>-1||t.indexOf('daily')>-1||t.indexOf('work')>-1)return add('For fresh daily wear: <strong>Dubai Citrus</strong> — AED 260, with bergamot, ginger and vetiver.');
+    if(t.indexOf('gift')>-1)return add('For gifting: <strong>Classic Gift Box</strong> (AED 420) or the <strong>Royal Oud Set</strong> (AED 780) for a grand gesture.');
+    if(t.indexOf('bakhoor')>-1||t.indexOf('home')>-1)return add('For home and majlis: <strong>Royal Bakhoor</strong> — AED 180, premium oud incense chips.');
+    if(t.indexOf('price')>-1||t.indexOf('cheap')>-1||t.indexOf('budget')>-1)return add('Sample prices start at AED 180 (Royal Bakhoor) and go to AED 780 (Royal Oud Set). Tell me your budget and I will match you.');
+    add('I can help you choose by occasion and budget — tap an option above, or ask me about oud, rose, fresh, bakhoor or gifts.');
+  }
+  launch.addEventListener('click',function(){
+    panel.hidden=!panel.hidden;
+    if(!panel.hidden&&!started){started=true;askOccasion();}
+    if(!panel.hidden)input.focus();
+  });
+  closeBtn.addEventListener('click',function(){panel.hidden=true;launch.focus();});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();var v=input.value.trim();if(!v)return;
+    add(v.replace(/</g,'&lt;'),'user');input.value='';answer(v);
+  });
+})();
+</script>
+</body>
+</html>
